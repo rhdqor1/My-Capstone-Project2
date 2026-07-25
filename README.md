@@ -7,8 +7,8 @@
 ## 📊 시스템 개념도 및 업무 흐름
 > 프로젝트의 전체적인 구조와 흐름입니다.
 
-![시스템 개념도](시스템개념도.png)
-![업무 흐름도](업무흐름도.png)
+![시스템 개념도](system_architecture.png)
+![업무 흐름도](Work_flow_chart.png)
 
 ## 🚀 핵심 기술 (Core Technologies)
 * **Zero-DCE (ONNX):** 딥러닝 기반 저조도 영상 화질 개선 (실시간 처리 최적화)
